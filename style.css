@@ -1,0 +1,110 @@
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #1e40af;
+    --bg-light: #f8fafc;
+    --bg-white: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --accent-bg: #eff6ff;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Professional Card Panels */
+.glass-panel {
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+    padding: 2.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-panel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Hero Section Refinement */
+#hero {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    background: var(--bg-white);
+    border-bottom: 1px solid var(--border-color);
+    position: relative;
+}
+
+.hero-overlay {
+    display: none; /* Removed for light theme */
+}
+
+/* Typography */
+h1, h2, h3 {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.gradient-text {
+    color: var(--primary-color);
+}
+
+/* Skill Badges */
+.skill-badge {
+    background: var(--accent-bg);
+    border: 1px solid #bfdbfe;
+    color: var(--secondary-color);
+    padding: 0.5rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin: 0.3rem;
+    display: inline-block;
+}
+
+/* Timeline Components */
+.timeline-item {
+    border-left: 2px solid #cbd5e1;
+    padding-left: 1.5rem;
+    position: relative;
+    margin-bottom: 2.5rem;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -7px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background: var(--primary-color);
+    border-radius: 50%;
+}
+
+/* Navigation */
+.navbar {
+    background: rgba(255, 255, 255, 0.9) !important;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-brand, .nav-link {
+    color: var(--text-main) !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Specific text coloring for secondary text */
+.text-muted {
+    color: var(--text-muted) !important;
+}
